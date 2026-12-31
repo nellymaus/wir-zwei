@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Nelly &amp; Ami</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="year.css">
+<link rel="stylesheet" href="ami.css">
+<style>
+body{overflow:auto}
+.shell{max-width:1100px;margin:0 auto;padding:18px}
+.shell .y-tabs{position:static;margin-bottom:14px}
+.shell .y-root{height:calc(100vh - 90px);min-height:600px}
+#toast2{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1D1B1B;color:#fff;padding:10px 18px;border-radius:99px;font-size:13px;z-index:9}
+#toast2:empty{display:none}
+@media (min-width:901px){.shell .y-v.am.on{height:100%}}
+@media (max-width:900px){.shell{padding:10px}.shell .y-root{height:auto}.am-map{min-height:360px}.y-v.am.on{overflow:visible}input,select{font-size:16px!important}}
+</style>
+</head>
+<body>
+<div class="shell"><div class="y-tabs" id="tabs"></div><div class="y-root" id="root"></div></div>
+<div id="toast2" role="status"></div>
+<script src="wienmap.js"></script>
+<script src="sync.js"></script>
+<script src="ami.js"></script>
+<script src="ami-seite.js"></script>
+</body>
+</html>
